@@ -1,0 +1,29 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.14.3, pytest-9.0.3, pluggy-1.6.0 -- /Users/nikhilkeshetti/Projects/ai-portfolio/projects/ab-test-causal-uplift-experimentation-suite/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/nikhilkeshetti/Projects/ai-portfolio/projects/ab-test-causal-uplift-experimentation-suite
+configfile: pyproject.toml
+testpaths: tests
+plugins: cov-7.1.0
+collecting ... collected 18 items
+
+tests/test_data.py::test_shapes PASSED                                   [  5%]
+tests/test_data.py::test_determinism PASSED                              [ 11%]
+tests/test_data.py::test_randomized_assignment_balanced PASSED           [ 16%]
+tests/test_data.py::test_positive_average_treatment_effect PASSED        [ 22%]
+tests/test_data.py::test_sleeping_dogs_exist PASSED                      [ 27%]
+tests/test_data.py::test_baseline_and_uplift_anticorrelated PASSED       [ 33%]
+tests/test_learners.py::test_score_shapes PASSED                         [ 38%]
+tests/test_learners.py::test_t_learner_targets_persuadables PASSED       [ 44%]
+tests/test_learners.py::test_response_targets_sure_things_not_persuadables PASSED [ 50%]
+tests/test_learners.py::test_t_learner_qini_beats_response PASSED        [ 55%]
+tests/test_learners.py::test_response_qini_not_better_than_random PASSED [ 61%]
+tests/test_metrics.py::test_ate_recovers_mean_tau PASSED                 [ 66%]
+tests/test_metrics.py::test_qini_curve_endpoints PASSED                  [ 72%]
+tests/test_metrics.py::test_perfect_uplift_score_beats_random_qini PASSED [ 77%]
+tests/test_metrics.py::test_top_budget_mask_fraction PASSED              [ 83%]
+tests/test_metrics.py::test_incremental_higher_for_oracle_than_random PASSED [ 88%]
+tests/test_runner.py::test_run_writes_summary_and_figures PASSED         [ 94%]
+tests/test_runner.py::test_uplift_learners_win_and_avoid_sleeping_dogs PASSED [100%]
+
+============================== 18 passed in 6.05s ==============================

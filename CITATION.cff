@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: ab-test-causal-uplift-experimentation-suite
+message: "An A/B-test and causal-uplift benchmark on 600k users comparing treat-all, response targeting, and T-/S-learner uplift models."
+authors:
+  - family-names: "Keshetti"
+    given-names: "Nikhil"
+date-released: "2025-05-21"
+version: "0.5.0"
+license: "MIT"
+url: "https://github.com/Keshetti-Nikhil/ab-test-causal-uplift-experimentation-suite"
